@@ -1,0 +1,11 @@
+step1::
+create project insert goes in header table
+step2::
+add item insert goes in item table inrelation with header table
+step3::
+create purchase Order insert goes in purchaseOrder table and detail table in relation with header and item table
+step4::
+get PurchaseOrderItemV03 which means inner join with POheader,POdetail,item,header so only created PO will get
+step5 ::
+get ItemV03View which means inner join b/w header and item and outer join b/w item and detail so added item will appear 
+and item table y stand ffor sstock item and n stand for non stock item

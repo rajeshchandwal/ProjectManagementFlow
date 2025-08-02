@@ -1,0 +1,55 @@
+
+
+step 1::
+ drop database completely
+   drop DATABASE project_management ;
+   
+step 2::
+ create database
+CREATE DATABASE  IF NOT EXISTS `project_management`;
+
+step 3 
+  run the application from eclipse then @Repository will create all database table including  PM_PURCHASE_ORDER_ITEM_V03
+  
+  step 4:: 
+  drop table PM_PURCHASE_ORDER_ITEM_V03 created by application
+  
+  drop table `PM_PURCHASE_ORDER_ITEM_V03`;
+  
+  step 5::
+  create view noow 
+USE `project_management`;
+
+DROP VIEW `PM_PURCHASE_ORDER_ITEM_V03`;
+
+
+Note::
+step1::
+create project example project Id =12 created successfully
+step2::
+create Item linking to this project 12
+step3::
+then check that record present in PM_Item_V03
+stp4::
+create PurchaseOrder for that proect
+
+step5::
+check in PM_PURCHASE_ORDER_ITEM_V03 
+
+create project will not appear in this view
+where as created purchase order will display in this view
+CREATE VIEW  `PM_PURCHASE_ORDER_ITEM_V03` AS SELECT 
+PIT.item_id,
+PPOD.quantity,
+PPOD.unit_price,
+PPOH.purchase_number,
+PIT.item_num,
+PIT.item_desc,
+PIT.flag
+FROM project_management.purchase_order_detail PPOD
+INNER JOIN project_management.purchase_order_header PPOH
+ON PPOD.po_header_detail_id = PPOH.purchase_header_id
+INNER JOIN project_management.item PIT
+ON PIT.item_id =PPOD.po_detail_item_id;
+
+

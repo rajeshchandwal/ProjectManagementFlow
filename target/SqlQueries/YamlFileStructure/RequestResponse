@@ -1,0 +1,43 @@
+path:
+   /purchaseOder/itemCheckIn
+   post:
+      requestBody:
+         content:
+          appplication/json:
+           schema:
+            $ref: '#/components/schmas/itemRequest'
+       response:
+       '200'
+         description: purchaseOder fetchhed successfully
+         content:
+          application/json:
+           schema:
+            properties:
+             meta:
+             type:object
+             properties:
+              rpp:
+              type: number
+              example: 10
+              totalPages:
+              type:number
+              example:33
+            data:
+             type :array
+             item:
+              $ref: '#/components/schmas/itemCheckInInfo'
+       '400':
+       description: Error occured while fetching the customer
+       content:
+         application/json:
+          schema:
+           example: Unable to fetch purchaseOrders'
+       '404':
+       description: Error occured while fetching the customer
+       content:
+         application/json:
+          schema:
+           example: Unable to fetch purchaseOrders
+           
+           
+        

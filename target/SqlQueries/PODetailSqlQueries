@@ -1,0 +1,7 @@
+SELECT * FROM project_management.purchase_order_detail;
+
+# purchase_detail_id, quantity, unit_price, po_detail_item_id, po_header_detail_id
+
+
+insert into project_management.purchase_order_detail( quantity, unit_price, po_detail_item_id, po_header_detail_id)
+values(12,10,1,1);

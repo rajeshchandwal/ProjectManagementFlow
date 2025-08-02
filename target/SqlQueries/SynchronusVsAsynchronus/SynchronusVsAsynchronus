@@ -1,0 +1,16 @@
+
+
+Asynchronus 
+Asynchronus programming, tasks are executed simultaniously
+Asynchronous is a non-blocking architecture that means here one or more operation are executed concurrently without waiting
+for each other
+
+Asynchronus technology
+Javascript is Asynchronus by defult
+
+
+synchrons::
+synchronous programming, tasks are executed sequentially, one after the other depending or not depending on each other
+
+synchrons technology
+Java synchrons by default

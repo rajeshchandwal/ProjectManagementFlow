@@ -1,0 +1,24 @@
+/purchaseOder/itemCheckIn
+example: /purchaseOder/itemCheckIn
+HTTP method: pst
+
+Request Body
+{
+projectId :1L,
+customerName : "Rahesh"
+}
+
+Resonse body
+  {
+    "meta": {
+     "rpp":10,
+     "totalPages" :150
+  },
+  "data":[
+    { 
+          "ProjectId": id,
+          "Name": "rajesh"
+     }
+      ]
+
+     }

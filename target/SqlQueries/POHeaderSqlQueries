@@ -1,0 +1,11 @@
+SELECT * FROM project_management.purchase_order_header;
+
+# # purchase_header_id, address, email, phone_number, purchase_number, vendor_name, vendor_number, poproject_id
+
+
+ insert 
+    into
+        project_management.purchase_order_header
+        ( address, email, phone_number, purchase_number, vendor_name, vendor_number, poproject_id) 
+    values
+        ('Mumbai','rChandwal@gail.com','9819618061','PO-C45487',"kamlesh","VEN-C345",1);

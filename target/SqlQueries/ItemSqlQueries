@@ -1,0 +1,18 @@
+SELECT * FROM project_management.item;
+
+# item_id, flag, quantity, unit_cost, itemheaderid
+UPDATE project_management.item set item_desc = "Nuts of size 5cm" where item_id in (2,3,4);
+
+UPDATE project_management.item set item_name = "NUTS" where item_id in (2,3,4);
+
+UPDATE project_management.item set item_num = "ITM-BOLT-635" where item_id in (5,6);
+truncate table  project_management.header;
+
+
+
+ insert 
+    into
+        project_management.item
+        (flag, quantity, unit_cost,itemheaderid) 
+    values
+        ('Y', 10, 15,1);

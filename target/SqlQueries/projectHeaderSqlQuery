@@ -1,0 +1,18 @@
+SELECT * FROM project_management.header;
+
+update project_management.header set project_name ="Construction-material"  where project_header_id in (6);
+-- AND project_number ="PM-MACHINE-564"
+
+update project_management.header set project_number ="PM-CONSTRUCTION-674"  where project_header_id in (6);
+truncate table  project_management.header;
+
+update   project_management.header set status ='OPEN' where  project_header_id in(1,2);
+# project_header_id, customer, manager, project_name, project_number, status
+
+
+ insert 
+    into
+        project_management.header
+        (customer, manager, project_name, project_number, status) 
+    values
+        ('rahul','manager','Contruction of building','PM-CONSTRUCTION-435','Y');

@@ -1,0 +1,24 @@
+components:
+ schemas:
+  itemRequest
+   type: object
+   properties:
+    projectId:
+     type: number
+     nullable: true
+     example: 286
+    customerName:
+     type: string
+     example: "Rajesh"
+     
+   itemCheckInInfo:
+    type: object
+    properties:
+    projectId:
+     type: number
+     nullable: true
+     example: 286
+    name:
+     type: string
+     example: "Hanu"
+     
